@@ -1,0 +1,11 @@
+has_guarantor,owns_home,job_title,monthly_income,loan_amount,approved
+yes,yes,Engineer,5000,2000,1
+no,no,Doctor,3000,1500,0
+yes,yes,Teacher,4000,1800,1
+no,no,Driver,2500,1200,0
+yes,yes,Unemployed,1000,800,0
+no,yes,Engineer,6000,2500,1
+no,no,Driver,2000,1000,0
+yes,no,Teacher,4500,1600,1
+yes,yes,Doctor,3200,1400,1
+no,no,Unemployed,1200,600,0
